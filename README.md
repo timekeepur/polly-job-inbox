@@ -8,6 +8,14 @@ An [eve](https://eve.dev) agent, built for the eve Builder Challenge.
 
 ![A forwarded newsletter on the left, and Polly's reply with ranked roles and a draft on the right](docs/preview.png)
 
+## Why this exists
+
+I have been looking for a job. Roles get posted every day, and each one sends you to a careers page where you apply to a single opening. No one at the company looks across every role and tells you which one fits you best. You do that work alone, one application at a time, and most of them go unanswered.
+
+What works better is a warm note to a real person about a role that truly fits. That takes time too. So I signed up for the newsletters in my field and gave the sorting to an agent. Now I forward each one to Polly and move on with my day. A few minutes later I know which roles are worth a note, and the first draft is already written.
+
+I am still looking. This tool has made the search lighter, and sharing it has started conversations I would not have had. It began as one piece of [PromptHaus](https://prompthausapp.com), and I pulled it out so anyone looking for work can run their own.
+
 ## How it works
 
 1. You forward a newsletter, such as the a16z Build newsletter, to your agent's address.
@@ -139,14 +147,6 @@ Set `PROMPTHAUS_USERNAME` and Polly adds that verified evidence to the benchmark
 - **The agent has few tools.** eve's default tools, such as the shell and open web fetching, are turned off in `agent/agent.ts`. Polly has the four tools above and web search.
 - **Polly opens public pages only.** Every link must be HTTPS. Private and local network addresses are refused, and each redirect is checked again.
 - **Nothing is sent for you.** The reply goes to you. A draft leaves your account only when you send it.
-
-## Why this exists
-
-I have been looking for a job. Roles get posted every day, and each one sends you to a careers page where you apply to a single opening. No one at the company looks across every role and tells you which one fits you best. You do that work alone, one application at a time, and most of them go unanswered.
-
-What works better is a warm note to a real person about a role that truly fits. That takes time too. So I signed up for the newsletters in my field and gave the sorting to an agent. Now I forward each one to Polly and move on with my day. A few minutes later I know which roles are worth a note, and the first draft is already written.
-
-I am still looking. This tool has made the search lighter, and sharing it has started conversations I would not have had. It began as one piece of [PromptHaus](https://prompthausapp.com), and I pulled it out so anyone looking for work can run their own.
 
 ## License
 
