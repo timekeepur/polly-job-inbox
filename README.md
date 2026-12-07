@@ -10,11 +10,15 @@ An [eve](https://eve.dev) agent, built for the eve Builder Challenge.
 
 ## Why this exists
 
-I have been looking for a job. Roles get posted every day, and each one sends you to a careers page where you apply to a single opening. No one at the company looks across every role and tells you which one fits you best. You do that work alone, one application at a time, and most of them go unanswered.
+Hey, I'm Uzair. Some people know me as [Timekeepur](https://timekeepur.com), and I am the founder of [PromptHaus](https://prompthausapp.com).
 
-What works better is a warm note to a real person about a role that truly fits. That takes time too. So I signed up for the newsletters in my field and gave the sorting to an agent. Now I forward each one to Polly and move on with my day. A few minutes later I know which roles are worth a note, and the first draft is already written.
+You find a company you want to work for. Its careers page can list more than 100 open roles, and it may let you apply to only five. No one there looks across every role and tells you which one fits you best. You do that work alone, and most applications go unanswered.
 
-I am still looking. This tool has made the search lighter, and sharing it has started conversations I would not have had. It began as one piece of [PromptHaus](https://prompthausapp.com), and I pulled it out so anyone looking for work can run their own.
+What works is a warm introduction. Teams hire the name they think of first, so the goal is to be that name when a team starts to think about who it needs. A short, honest note to a real person about a role that truly fits is how that starts.
+
+So I signed up for the hiring newsletters in my field and gave the sorting to an agent. I forward each one to Polly and move on with my day. A few minutes later I know which roles are worth a note, and the first draft is already written.
+
+Polly is a small scratch at the surface of a much deeper problem, and that deeper problem is what I work on at PromptHaus. I built Polly for myself. I pulled it out as its own project so anyone can run their own.
 
 ## How it works
 
