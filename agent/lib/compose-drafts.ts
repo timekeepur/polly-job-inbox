@@ -111,7 +111,9 @@ export function composeDraftBody(input: {
       ? [`${draftCopy.resumeAttached} ${draftCopy.moreWork}`, ...links].join("\n")
       : draftCopy.resumeAttached
 
-  const paragraphs = [greetingLine(input.recipient), opening, input.whyLine, proof, draftCopy.thanks, input.senderName]
+  // With no why line, the draft keeps a marked blank, so the sender adds the personal sentence.
+  const why = input.whyLine ?? draftCopy.personalize
+  const paragraphs = [greetingLine(input.recipient), opening, why, proof, draftCopy.thanks, input.senderName]
   return plainDashes(paragraphs.filter((paragraph): paragraph is string => Boolean(paragraph)).join("\n\n"))
 }
 
@@ -154,6 +156,7 @@ export function composeOutreachDrafts(input: {
       fitScore: role.fitScore,
       fitReason: whyLine ?? role.reasons[0] ?? replyCopy.fitFallback,
       subject: draftCopy.subject(roleTitle, role.company),
+      hasBlank: whyLine === null,
       body: composeDraftBody({
         recipient,
         senderName,
@@ -220,8 +223,11 @@ export function formatReplyEmail(input: {
       `${applyLabel}: ${apply.url}`,
       contactLine(draft.recipient),
       `[${replyCopy.openDraft}](${mailto})`,
+      draft.hasBlank ? replyCopy.blankNote : "",
       quote(`${replyCopy.subjectLine(draft.subject)}\n\n${draft.body}`),
-    ].join("\n\n")
+    ]
+      .filter(Boolean)
+      .join("\n\n")
   })
 
   const footer = [

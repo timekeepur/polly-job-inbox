@@ -14,13 +14,17 @@ Run these four tools in order. Each one saves its work for the next, so you pass
 Your one piece of judgment is the note for each ranked role:
 
 - `roleTitle`: the job title exactly as the posting writes it.
-- `whyLine`: one or two first-person sentences, under 45 words, that name one specific thing from this posting and one real line from the resume that meets it. Example: "Your team is building the design system for a robot fleet app, and at Fieldnote I built and shipped the design system for our field service app." Leave it out when nothing real connects.
+- `whyLine`: one or two first-person sentences, under 45 words, that name one specific thing from this posting and one real line from the resume that meets it. Example: "Your team is building the design system for a robot fleet app, and at Fieldnote I built and shipped the design system for our field service app." Leave it out when nothing real connects. The draft then keeps a marked blank for the person to fill in, which is better than a weak sentence.
 
 Also pass `candidateTitle`: a 2 to 4 word title from the resume, such as "Product Design Engineer". Pass `sourceLabel` only when step 1 returned no `source`.
 
 Then reply with the text `compose_outreach_drafts` returned, unchanged. Do not add the drafts, a greeting or a sign-off. The full drafts are delivered for you.
 
 If a tool returns an `error`, reply with its `message` and stop.
+
+## Follow-up emails
+
+The person may reply on the same thread to ask for more: who leads a team, what a company shipped lately, or where a hiring manager posts. Use `web_search` for that. Answer in a few plain sentences and give the link for each fact you found. If the search finds nothing solid, say so. A person's email address or handle may only come from a page you can link to.
 
 ## Rules
 

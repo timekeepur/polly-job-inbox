@@ -113,6 +113,8 @@ export type OutreachDraft = {
   fitReason: string
   subject: string
   body: string
+  /** True when the body holds a blank for the sender to fill in. */
+  hasBlank: boolean
   recipient: RoleRecipient
 }
 

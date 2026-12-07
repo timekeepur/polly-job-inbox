@@ -41,9 +41,12 @@ export default defineEval({
       },
     })
 
-    // The note with a stock phrase was dropped, so that draft goes out without a why line.
+    // The note with a stock phrase was dropped. That draft keeps a marked blank in its place.
     t.calledTool("compose_outreach_drafts", {
-      output: (value) => !/passionate about|excited to apply/i.test(email(value)) && !/[–—]/.test(email(value)),
+      output: (value) =>
+        !/passionate about|excited to apply/i.test(email(value)) &&
+        !/[–—]/.test(email(value)) &&
+        email(value).includes("> [Add one sentence here about why this role fits you.]"),
     })
   },
 })

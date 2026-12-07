@@ -13,6 +13,8 @@ export const draftCopy = {
     const role = roleTitle ? `the ${roleTitle} role at ${company}` : `an open role at ${company}`
     return source ? `I saw ${role} in ${source}.` : `I saw ${role}.`
   },
+  /** The blank a person fills in when no honest why line could be written for them. */
+  personalize: "[Add one sentence here about why this role fits you.]",
   resumeAttached: "My resume is attached.",
   moreWork: "More of my work:",
   portfolio: (url: string) => `Portfolio: ${url}`,
@@ -40,6 +42,7 @@ export const replyCopy = {
   apply: "Apply",
   careersPage: "Careers page",
   openDraft: "Open this draft in Mail",
+  blankNote: "This draft has one blank for you. Fill it in before you send.",
   contactNamed: (label: string) => `Contact named in the email: ${label}`,
   contactEmail: (email: string) => `Email on the posting: ${email}`,
   contactNone: "No public email. Use the apply link, or add a recipient in Mail.",

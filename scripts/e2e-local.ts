@@ -209,6 +209,7 @@ try {
   check("the reply has a link that opens each draft", (reply?.html ?? "").includes("mailto:jobs@northwind.example"))
   check("the reply is the email the tools built", text.includes("Benchmarked against your resume"))
   check("the role that does not fit is left out", !text.includes("Quillon"))
+  check("a draft with no honest why line keeps a blank to fill in", text.includes("This draft has one blank for you"))
 
   // Set E2E_SAVE_HTML to a file path to keep the reply, for a look at what lands in the inbox.
   if (process.env.E2E_SAVE_HTML && reply?.html) writeFileSync(process.env.E2E_SAVE_HTML, reply.html)

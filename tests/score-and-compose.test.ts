@@ -82,6 +82,9 @@ test("each draft says who, where the role was seen, and why", () => {
   // The stock-phrase note was dropped, and the named contact is greeted by first name.
   assert.ok(!/passionate/.test(drafts[1]!.body))
   assert.ok(drafts[1]!.body.startsWith("Hi Priya,"))
+  // In its place the draft keeps a marked blank, and only that draft is flagged.
+  assert.ok(drafts[1]!.body.includes("[Add one sentence here about why this role fits you.]"))
+  assert.deepEqual(drafts.map((draft) => draft.hasBlank), [false, true])
   // No wallet, so no wallet line.
   assert.ok(!/PromptHaus/.test(drafts[0]!.body))
 })
